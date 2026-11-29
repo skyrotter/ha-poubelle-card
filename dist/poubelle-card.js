@@ -759,7 +759,7 @@ var nl_default = {
       entity: "Sensor, kalender of input_datetime met de volgende ophaaldag. Laat leeg om het onderstaande schema te gebruiken.",
       start_date: "Een willekeurige datum waarop de container is of wordt opgehaald. De ophaaldagen herhalen zich elke N weken vanaf deze datum.",
       every: "1 = wekelijks, 2 = tweewekelijks, 4 = om de vier weken. Vereist een startdatum.",
-      weeks: "ISO-weeknummer pariteit. Wordt genegeerd als er een startdatum is ingesteld.",
+      weeks: "Even of oneven ISO-weeknummer. Wordt genegeerd als er een startdatum is ingesteld.",
       holidays: "Wat er gebeurt wanneer een ophaaldag op een feestdag valt.",
       holiday_calendar: "Kalender van de Holiday-integratie. Wordt automatisch gevonden als dit leeg is.",
       workday_calendar: "Kalender van de Workday-integratie, gebruikt door “volgende werkdag”. Wordt automatisch gevonden als dit leeg is.",
