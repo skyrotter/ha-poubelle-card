@@ -1,6 +1,7 @@
 /* Translations live in src/lang/<code>.json and are bundled into the card at build time.
  * To add a language: copy en.json to <code>.json (HA language code, e.g. de, pt-BR), translate the values,
  * and add it to LANGS below. Missing keys fall back to English. Day and month names come from Intl. */
+import de from './lang/de.json';
 import en from './lang/en.json';
 import fr from './lang/fr.json';
 import sr from './lang/sr.json';
