@@ -1,0 +1,124 @@
+{
+  "language_name": "Deutsch",
+  "card": {
+    "bin": {
+      "grey": "Graue Tonne",
+      "black": "Schwarze Tonne",
+      "yellow": "Gelbe Tonne",
+      "green": "Grüne Tonne",
+      "blue": "Blaue Tonne",
+      "brown": "Braune Tonne",
+      "red": "Rote Tonne",
+      "purple": "Lila Tonne",
+      "burgundy": "Bordeauxrote Tonne",
+      "lime": "Limettengrüne Tonne"
+    },
+    "bag": {
+      "grey": "Grauer Sack",
+      "black": "Schwarzer Sack",
+      "yellow": "Gelber Sack",
+      "green": "Grüner Sack",
+      "blue": "Blauer Sack",
+      "brown": "Brauner Sack",
+      "red": "Roter Sack",
+      "purple": "Lila Sack",
+      "burgundy": "Bordeauxroter Sack",
+      "lime": "Limettengrüner Sack"
+    },
+    "bulky": "Sperrmüll",
+    "emptied": "Geleert",
+    "emptied_txt": "Heute geleert ✅",
+    "today": "Leerung",
+    "today_txt": "Leerung heute 🚛",
+    "eve": "Heute Abend",
+    "eve_txt": "Heute rausstellen! 🌙",
+    "in_days": "In {n} T.",
+    "next_weekday": "Leerung am {day}",
+    "next_date": "Leerung am {date}",
+    "fill": "Füllstand",
+    "unknown": "Unbekanntes Datum",
+    "moved": "verschoben (Feiertag)",
+    "warn_no_holiday_calendar": "Kein Feiertagskalender gefunden: Holiday-Integration hinzufügen",
+    "warn_no_workday_calendar": "Kein Werktagskalender gefunden: Workday-Integration hinzufügen"
+  },
+  "editor": {
+    "labels": {
+      "bin": "Farbe",
+      "name": "Name",
+      "container": "Behälter",
+      "image": "Eigenes Bild (ersetzt die Grafik)",
+      "entity": "Entität (optional)",
+      "calendar_filter": "Kalenderfilter (Titel enthält)",
+      "calendar_offset": "Kalenderversatz (Tage)",
+      "days": "Abholtage",
+      "start_date": "Startdatum (eine bekannte Leerung)",
+      "every": "Alle N Wochen",
+      "weeks": "Wochen",
+      "month_week": "Einmal im Monat",
+      "month_day": "Tag des Monats (1–31)",
+      "months": "Abholmonate (leer = ganzjährig)",
+      "holidays": "Feiertage",
+      "holiday_calendar": "Feiertagskalender",
+      "workday_calendar": "Werktagskalender",
+      "hour": "Abholuhrzeit",
+      "interval": "Tage zwischen Leerungen",
+      "scale": "Größe",
+      "headroom": "Abstand oben",
+      "compact": "Kompakt",
+      "show_meter": "Füllstandsanzeige",
+      "show_status": "Statustext",
+      "theme_background": "HA-Theme-Hintergrund",
+      "full_color": "Vollständig gefärbte Tonne",
+      "language": "Sprache"
+    },
+    "helpers": {
+      "entity": "Sensor, Kalender oder input_datetime mit der nächsten Leerung. Leer lassen, um den Zeitplan unten zu verwenden.",
+      "start_date": "Ein beliebiges Datum, an dem die Tonne geleert wurde oder wird. Die Leerungen wiederholen sich ab diesem Tag alle N Wochen.",
+      "every": "1 = wöchentlich, 2 = alle zwei Wochen, 4 = alle vier Wochen. Benötigt ein Startdatum.",
+      "weeks": "ISO-Wochenparität. Wird ignoriert, wenn ein Startdatum festgelegt ist.",
+      "holidays": "Was passiert, wenn eine Leerung auf einen Feiertag fällt.",
+      "holiday_calendar": "Kalender aus der Holiday-Integration. Wird automatisch erkannt, wenn leer gelassen.",
+      "workday_calendar": "Kalender aus der Workday-Integration, genutzt für „nächster Werktag“. Wird automatisch erkannt, wenn leer gelassen.",
+      "hour": "Uhrzeit, zu der die Müllabfuhr kommt; danach wird die Tonne als geleert angezeigt.",
+      "interval": "Wird nur mit einer Sensor-Entität verwendet, um den Füllstand zu schätzen."
+    },
+    "options": {
+      "container": {
+        "wheelie_bin": "Mülltonne",
+        "bag": "Müllsack",
+        "bulky": "Sperrmüll"
+      },
+      "weeks": {
+        "all": "Jede Woche",
+        "even": "Gerade Wochen",
+        "odd": "Ungerade Wochen"
+      },
+      "month_week": {
+        "": "Jede Woche",
+        "1": "1. des Monats",
+        "2": "2. des Monats",
+        "3": "3. des Monats",
+        "4": "4. des Monats",
+        "last": "Letzter des Monats"
+      },
+      "holidays": {
+        "none": "Feiertage ignorieren",
+        "next_day": "Auf den nächsten Tag verschieben",
+        "next_work_day": "Auf den nächsten Werktag verschieben",
+        "shift_week": "Auf die nächste Woche verschieben",
+        "shift_rest_of_week": "Rest der Woche um +1 Tag verschieben",
+        "cancel": "Fällt aus"
+      },
+      "language": {
+        "auto": "Automatisch (Home-Assistant-Sprache)"
+      }
+    }
+  },
+  "errors": {
+    "bin_required": "„bin“ festlegen ({bins})",
+    "bin_unknown": "Unbekannte Tonne „{bin}“ (verwende {bins})",
+    "schedule_required": "„days“ (z. B. [1, 4]), „start_date“, „month_day“ oder „entity“ festlegen",
+    "start_date_invalid": "„start_date“ muss ein Datum wie 2026-11-04 sein",
+    "holidays_unknown": "Unbekannter „holidays“-Wert „{value}“ (verwende {values})"
+  }
+}
